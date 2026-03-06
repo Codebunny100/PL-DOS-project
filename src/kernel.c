@@ -36,19 +36,19 @@ void clear_screen() {
 }
 
 void kmain() {
-    clear_screen();
+    // title banner on boot
+    clear_screen(); // wipes the screen at boot
+    print("PL-DOS v0.2\n", 0x0B);       // bright cyan text
+    print("================\n", 0x0F);   // white underline
 
-    print("Booting MyOS...", 0x0F);
-    newline();
+    // first screen
+    print("Kernel loaded successfully.\n", 0x0A); // bright green
+    print("Copyright 2026 Poniek Labs\n", 0x0E); // bright yellow
 
-    print("Kernel loaded successfully.", 0x0A);
-    newline();
+    // keyboard input placeholder
+    print("Press any key to continue...\n", 0x0F); // white
 
-    print("Running inside QEMU.", 0x0E);
-    newline();
-
-    while (1) {
-        // halt CPU to save cycles
-        __asm__("hlt");
+    while(1){
+        __asm__("hlt"); // idle CPU
     }
 }
