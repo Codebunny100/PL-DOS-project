@@ -1,0 +1,19 @@
+# PL-DOS .gitignore
+
+# Compiled object files
+*.o
+*.bin
+*.img
+
+# Build directories
+/build/
+/iso/
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.swo
+
+# VS Code settings
+.vscode/
